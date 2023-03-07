@@ -1,5 +1,3 @@
-# Usage on Sailfish OS
-
 Use of gols in Sailfish OS currently requires USB OTG adapter and the watch needs to be connected with the USB cable to the phone to be able to synchronize.
 
 1. Install pip dependencies
